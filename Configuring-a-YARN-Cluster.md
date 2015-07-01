@@ -14,10 +14,12 @@ If you have too many Lucys, you'll be paying them to stand around, waiting for c
 
 To process information, you need CPU and memory resources. A *vcore* is a logical unit of processing power, equal to a physical CPU core or a hyperthreaded virtual CPU core.
 
-ResourceManager: A master daemon that authorizes submitted jobs to run, assigns an ApplicationMaster to them, and enforces resource limits.
+A *container* is a temporary allocation of vcore and memory resources to perform a specific job.
 
-NodeManager: A worker daemon that launches ApplicationMaster and task containers.
+Each job has an *ApplicationMaster* that requests containers configured with optimal resources from the available pool of vcores and memory.
 
-ApplicationMaster: A supervisory task that requests the resources needed for executor tasks. An ApplicationMaster runs on a different NodeManager for each application. The ApplicationMaster requests containers, which are sized by the resources a task requires to run.
+A *NodeManager* is a worker daemon that launches ApplicationMasters and containers.
 
-Container: A resource bucket and process space for a task. A container’s resources consist of vcores and memory.
+A *ResourceManager* is a master daemon that queues up submitted jobs, assigns an ApplicationMaster to run each job, and allocates resources sufficient to complete each job.
+
+
