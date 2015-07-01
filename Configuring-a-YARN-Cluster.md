@@ -10,11 +10,13 @@ To handle additional throughput, you can add more Lucys. However, there is a thr
 
 If you have too many Lucys, you'll be paying them to stand around, waiting for chocolates to pass by. So there is a sweet spot (pun intended) where you will have just enough Lucys to handle the throughput without Lucys standing around doing nothing. That is the goal of "tuning" your system.
 
-#Configuring Containers
+#Elements of the HDFS Cluster
 
-To process information, you need CPU and memory resources. A *vcore* is a logical unit of processing power, equal to a physical CPU core or a hyperthreaded virtual CPU core. 
+To process information, you need CPU resources. A *vcore* is a logical unit of processing power, equal to a physical CPU core or a hyperthreaded virtual CPU core.
 
 A *container* is a temporary allocation of vcore and memory resources to perform a specific job. One container equals one Lucy.
+
+A *spindle* is a unit of hard disk storage. In the Lucy analogy, spindles equal candy wrappers.
 
 Each job has an *ApplicationMaster* that requests containers configured with optimal resources from the available pool of vcores and memory. One ApplicationMaster equals one demanding supervisor.
 
