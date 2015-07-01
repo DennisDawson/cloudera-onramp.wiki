@@ -1,6 +1,6 @@
 Before we start, here's an analogy for the problem we're going to solve.
 
-
+![Lucy in the Chocolate Factory](https://github.com/DennisDawson/cloudera-onramp/blob/master/img/chocolateFactory.png)
 
 [I Love Lucy - The Chocolate Factory](https://www.youtube.com/watch?v=D6LUg-siJVs)
 
