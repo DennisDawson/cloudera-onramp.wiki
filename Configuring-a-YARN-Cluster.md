@@ -1,8 +1,8 @@
 Before we start, here's an analogy for the problem we're going to solve.
 
-![Lucy in the Chocolate Factory](https://github.com/DennisDawson/cloudera-onramp/blob/master/img/chocolateFactory.png)
-
 [I Love Lucy - The Chocolate Factory](https://www.youtube.com/watch?v=D6LUg-siJVs)
+
+![Lucy in the Chocolate Factory](https://github.com/DennisDawson/cloudera-onramp/blob/master/img/chocolateFactory.png)
 
 Lucy is wrapping chocolates. She has two hands (processing), wrappers (storage), and a conveyor belt (throughput). One Lucy can handle a limited amount of throughput. If the chocolates pass by more quickly than she can catch them, some of them will fall on the floor (or end up stuck in her hat). In CDH terms, when throughput exceeds processing capacity there is data loss.
 
