@@ -24,4 +24,4 @@ A *NodeManager* is a worker daemon that launches ApplicationMasters and containe
 
 A *ResourceManager* is a master daemon that queues up submitted jobs, assigns an ApplicationMaster to run each job, and allocates resources sufficient to complete each job. One ResourceManager equals Mr. Hershey.
 
-
+# Configuring a Lucy
