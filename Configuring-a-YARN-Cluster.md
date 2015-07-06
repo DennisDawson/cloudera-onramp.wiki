@@ -6,9 +6,7 @@ Before we start, here's an analogy for the problem we're going to solve.
 
 Lucy (processor) is wrapping (storing) chocolates (data) passing by on a conveyor belt (throughput).
 
-One Lucy can handle a limited number of chocolates within a certain amount of time. If the chocolates pass by more quickly than she can catch them, some of them will fall on the floor (or end up stuck in her hat).
-
-In MapReduce terms, when throughput exceeds processing capacity there is data loss.
+Lucy can handle a limited number of chocolates within a certain amount of time. If the chocolates pass by more quickly than she can catch them, some fall to the floor or end up in her hat. In MapReduce terms, when throughput exceeds processing capacity there is data loss.
 
 To handle additional throughput, you can add more Lucys. However, there is a threshold where no more Lucys will fit on one conveyor belt. You can add more conveyor belts to fit more Lucys, until they can handle all throughput.
 
