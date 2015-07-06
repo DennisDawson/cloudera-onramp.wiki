@@ -24,6 +24,8 @@ To process MapReduce information, you need resources for CPU, memory, and storag
 
 * A *spindle* is a unit of hard disk storage.
 
+A *DataNode* is a server host that runs containers.
+
 Each job has an *ApplicationMaster* that requests containers configured with optimal resources from the available pool of vcores and memory.
 
 A *NodeManager* is a worker daemon that launches ApplicationMasters and containers.
