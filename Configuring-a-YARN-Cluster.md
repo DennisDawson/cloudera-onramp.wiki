@@ -18,11 +18,11 @@ If you have too many Lucys, you'll be paying them to stand around, waiting for c
 
 To process MapReduce information, you need resources for CPU, memory, and storage.
 
-*A *vcore* is a logical unit of processing power, equal to a physical CPU core or a hyperthreaded virtual CPU core.
+* A *vcore* is a logical unit of processing power, equal to a physical CPU core or a hyperthreaded virtual CPU core.
 
-*A *container* is a temporary allocation of vcore and memory resources to perform a specific job. One container equals one Lucy.
+* A *container* is a temporary allocation of vcore and memory resources to perform a specific job. One container equals one Lucy.
 
-*A *spindle* is a unit of hard disk storage.
+* A *spindle* is a unit of hard disk storage.
 
 Each job has an *ApplicationMaster* that requests containers configured with optimal resources from the available pool of vcores and memory. One ApplicationMaster equals one demanding supervisor.
 
