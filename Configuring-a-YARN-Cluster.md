@@ -32,7 +32,6 @@ A *ResourceManager* is a master daemon that queues up submitted jobs, assigns an
 
 # Configuring a DataNode
 
-Create a datanode using appropriate hardware for optimal performance.
+When you configure a DataNode, it might seem like more is always better: more memory, more vcores, more disks. In practice, you want to optimize your system based on the maximum capacity of one of those three elements.
 
-# 
 
